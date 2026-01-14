@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>POS Multiple Barcodes Search</title>
+  </head>
+  <body>
+    <h1>POS Multiple Barcodes Search</h1>
+    <p>
+      Enables POS text search to find products by additional barcodes defined in
+      <strong>product_multiple_barcodes</strong>. No new screens or buttons.
+    </p>
+    <h2>Key Features</h2>
+    <ul>
+      <li>Search by any additional barcode in the POS search bar.</li>
+      <li>Works after reloads and in new sessions.</li>
+      <li>Lightweight payload: only barcode strings are sent to the POS.</li>
+    </ul>
+    <h2>How to Test</h2>
+    <ol>
+      <li>Assign additional barcodes to a product.</li>
+      <li>Open a POS session and hard refresh.</li>
+      <li>Type the additional barcode in the search bar.</li>
+      <li>The product should appear in results.</li>
+    </ol>
+  </body>
+</html>
